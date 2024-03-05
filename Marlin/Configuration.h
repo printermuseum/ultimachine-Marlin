@@ -295,6 +295,7 @@
   #endif
   #define E0_DRIVER_TYPE TMC2130
   #define E1_DRIVER_TYPE TMC2130
+  #define E2_DRIVER_TYPE TMC2130
 #elif ENABLED(MiniV3)
   #define X_DRIVER_TYPE  TMC2209
   #define Y_DRIVER_TYPE  TMC2209

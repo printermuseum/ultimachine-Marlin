@@ -129,7 +129,7 @@ enum StealthIndex : uint8_t {
   TMC_SPI_DEFINE(W, W);
 #endif
 #if AXIS_HAS_SPI(E0)
-  TMC_HW_SPI_DEFINE_E(0);
+  TMC_SPI_DEFINE_E(0);
 #endif
 #if AXIS_HAS_SPI(E1)
   TMC_HW_SPI_DEFINE_E(1);
