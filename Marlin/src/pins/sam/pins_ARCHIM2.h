@@ -147,27 +147,27 @@
   #define Z_CS_PIN                            45  // PC18 Z_nCS
 #endif
 
-#define E0_STEP_PIN                          107  // PB10 E1-STEP -AddOns *
-#define E0_DIR_PIN                            96  // PC10 E1-DIR -AddOns *
-#define E0_ENABLE_PIN                        105  // PB22 E1-EN -AddOns *
+#define Z2_STEP_PIN                          107  // PB10 E1-STEP -AddOns *
+#define Z2_DIR_PIN                            96  // PC10 E1-DIR -AddOns *
+#define Z2_ENABLE_PIN                        105  // PB22 E1-EN -AddOns *
+#ifndef Z2_CS_PIN
+  #define Z2_CS_PIN                          104  // PC20 E1_nCS -AddOns *
+#endif
+
+#define E0_STEP_PIN                           22  // PB26 E2_STEP *
+#define E0_DIR_PIN                            97  // PB24 E2_DIR -AddOns *
+#define E0_ENABLE_PIN                         18  // PA11 E2-EN
 #ifndef E0_CS_PIN
-  #define E0_CS_PIN                          104  // PC20 E1_nCS -AddOns *
+  #define E0_CS_PIN                           19  // PA10 E2_nCS
 #endif
 
-#define E1_STEP_PIN                           22  // PB26 E2_STEP *
-#define E1_DIR_PIN                            97  // PB24 E2_DIR -AddOns *
-#define E1_ENABLE_PIN                         18  // PA11 E2-EN
+#define E1_STEP_PIN                           93
+#define E1_DIR_PIN                            94
+#define E1_ENABLE_PIN                         95
 #ifndef E1_CS_PIN
-  #define E1_CS_PIN                           19  // PA10 E2_nCS
+  #define E1_CS_PIN                           77
 #endif
-
-#define E2_STEP_PIN                           21  // PB13
-#define E2_DIR_PIN                            100 // PB8
-#define E2_ENABLE_PIN                         108 // PB9
-#ifndef E2_CS_PIN
-  #define E2_CS_PIN                           66  // PB15
-#endif
-#define E2_DIAG_PIN                           53  // PB14
+#define E1_DIAG_PIN                           103 
 
 //
 // SPI pins for TMC2130 stepper drivers.

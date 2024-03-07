@@ -26,7 +26,7 @@
 #define LULZBOT_FILAMENT_RUNOUT
 //#define LULZBOT_BLTouch
 //#define LULZBOT_LONG_BED
-//#define TazDualZ
+#define TazDualZ
 
 /**
  * Marlin 3D Printer Firmware

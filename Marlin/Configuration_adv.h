@@ -1987,7 +1987,7 @@
    * [1] On AVR an interrupt-capable pin is best for UHS3 compatibility.
    */
   #if ANY(TAZPro, TAZProXT, TAZProV2, MiniV3)
-    #define USB_FLASH_DRIVE_SUPPORT
+    //#define USB_FLASH_DRIVE_SUPPORT
   #endif
   #if ENABLED(USB_FLASH_DRIVE_SUPPORT)
     /**
@@ -3639,9 +3639,9 @@
    * Enable M122 debugging command for TMC stepper drivers.
    * M122 S0/1 will enable continuous reporting.
    */
-  #if ENABLED(MiniV3)
+
     #define TMC_DEBUG
-  #endif
+
 
   /**
    * You can set your own advanced settings by filling in predefined functions.
